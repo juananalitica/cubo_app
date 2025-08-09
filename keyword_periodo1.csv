@@ -1,0 +1,146 @@
+﻿Tipo Indicador,Termino,Subdivision,Definicion,Calculo,Tipo Cartera
+Indicador de gestion,Gestiones,Gestiones totales,"Gestiones realizadas en todos los medios (asesor, maquina y virtual)",,Vigente - Castigada
+Indicador de gestion,Gestiones,Gestiones asesor,"Gestiones realizadas por asesor (Linea salida, entrada y Whastapp)",,Vigente - Castigada
+Indicador de gestion,Gestiones,Gestiones maquina,Gestiones realizadas a traves del macador ,,
+Indicador de gestion,Gestiones,Gestiones virtuales,"Gestiones realizadas a través de medios virtuales (tts,bot,pom,mensajes bidireccionales, WhatsApp autogestión, App)",,Vigente - Castigada
+Indicador de gestion,Penetracion,,Porcentaje de clientes asignados que han tenido una gestion por cualquier canal,Total clientes gestionados / Total clientes asignados para la gestion,Vigente - Castigada
+Indicador de gestion,Contacto,Contacto con titular,Contacto directo con el titular de la cuenta en las gestiones realizadas con asesor o gestion virtual,Gestiones de asesor con contacto = TITULAR / total de gestiones asesor o virtual,Vigente - Castigada
+Indicador de gestion,Contacto,Contacto con persona,Contacto con persona en la gestion del asesor independientemente si es el titular de la cuenta o un tercero,"Gestion de asesor con contacto incluye: AVALISTA, TERCERO, TITULAR / total de gestiones asesor",Vigente - Castigada
+Indicador de gestion,Contacto,Profundidad,Porcentaje de clientes unicos asignados que han tenido un contacto por cualquier canal,"Gestion de asesor con contacto incluye: AVALISTA, TERCERO, TITULAR / total clientes asignados para la gestion",Vigente - Castigada
+Indicador de gestion,Contacto,Contactabilidad transversal con titular,"Porcentaje de contactos con titular sobre el total de gestiones (asesor, maquina y virtual)",Gestion de asesor con contacto incluye: TITULAR / total clientes gestiones,Vigente - Castigada
+Indicador de gestion,Contacto,Contactabilidad marcador con persona,"Contacto con persona (titular, avalista o tercero) sobre el total de gestiones de asesor y maquina",Gestion de asesor con contacto (asesor + buzon de maquina) / total de gestiones asesor + maquina,Vigente - Castigada
+Indicador de gestion,Efectividad,Efectividad asesor,"Negociación realizada en la gestion del asesor (acuerdo de pago o alternativa de pago) donde se logra un compromiso de pago ya sea para quedar al dia, para la cancelacion total de la deuda o por un abono a la deuda.","Gestiones de asesor con efectividad = TIT efectivos / total gestion de asesor con contacto TIT efectivo + no efectivos (campo calculado, se excluye el N/A)",Vigente - Castigada
+Indicador de gestion,Efectividad,Efectividad Virtual,"Negociación realizada en la gestion virtual (acuerdo de pago o alternativa de pago) donde se logra un compromiso de pago ya sea para quedar al dia, para la cancelacion total de la deuda o por un abono a la deuda.",Gestiones virtuales con efectividad = 'EFECTIVO' / total gestiones virtuales con contacto = 'TITULAR',Vigente - Castigada
+Indicador de gestion,Cumplimiento,Cumplimiento de acuerdos,Cuando un cliente cumple con el pago del valor total pactado en la negociacion,,Vigente - Castigada
+Indicador de gestion,Cumplimiento,Cumplimiento de promesas ,Cuando un cliente cumple con el pago de los compromisos generados para llegar al valor total pactado en la negociacion,,Vigente - Castigada
+Indicador de gestion,Normalizacion,"Tasa de normalización 
+en saldo - Comercial",Porcentaje de participación del saldo a capital de clientes que estaba en mora y se logra poner al día por asignación,Saldo a capital de clientes que estaban en mora y se pusieron al día en cartera vigente (0 días de mora)/(Total saldo a capital de clientes que continuan en mora cartera vigente + saldo de los clientes que se pusieron al día),Vigente
+Indicador de gestion,Normalizacion,Tasa de normalización en cuentas - Comercial,Porcentaje de participación de cuentas de clientes que estaba en mora y se logra poner al día por asignación,Cantidad de cuentas que estaban en mora y se pusieron al día en cartera vigente (0 días de mora)/(Total cuentas que continuan en mora cartera vigente + cuentas que se pusieron al día),Vigente
+Indicador Gerencial,Normalizacion,Tasa de normalizacion en saldo - Estrategia,Porcentaje de participación del saldo a capital de clientes que estaba en mora a inicio de mes que se logra poner al día a fin de mes,Saldo a capital de clientes que estaban en mora y se pusieron al día en cartera vigente (0 días de mora) a fin de mes/(Total saldo a capital de clientes que continuan en mora cartera vigente + saldo de los clientes que se pusieron al día a fin de mes),Vigente
+Indicador Gerencial,Normalizacion,Tasa de normalizacion en cuentas - Estrategia,Porcentaje de participación de cuentas de clientes que estaba en mora a inicio de mes que se logra poner al día a fin de mes,Cantidad de cuentas que estaban en mora y se pusieron al día en cartera vigente (0 días de mora) a fin de mes/(Total cuentas que continuan en mora cartera vigente + cuentas que se pusieron al día a fin de mes),Vigente
+Indicador de gestion,Recaudo,Recaudo cartera vigente,Monto de dinero que se recibe de parte del cliente o aseguradora por el uso de sus productos en estado vigente,,Vigente
+Indicador de gestion,Recaudo,Recaudo de cartera castigada (cobranzas),Monto de dinero que se recibe del cliente o aseguradora por productos en estado castigado (Incluye honorarios),,Castigada
+Indicador de gestion,Recaudo,Recuperación de cartera castigada (Financiero),"Monto de dinero recibido sea por parte del cliente, la aseguradora o venta de cartera por productos castigados (no incluye honorarios)",Recaudo-(18%) Honorarios generados,Castigada
+Indicador de gestion,Intensidad,Intensidad a la cartera total,"Promedio de gestiones realizadas a las obligaciónes en cada uno de los buckets de mora. Pueden ser asesor, maquina o virtual","Numero de gestiones totales ( Asesor, Marcador, Virtual ) / Numero de obligaciones totales",Vigente - Castigada
+Indicador de gestion,Intensidad,Intensidad de asesor a la cartera,Promedio de gestiones realizadas por asesor a las obligaciónes en cada uno de los buckets de mora,Numero de gestiones realizadas por asesor  / Numero de obligaciones totales,Vigente - Castigada
+Indicador de gestion,Intensidad,Intensidad de maquina a la cartera,Promedio de gestiones realizadas por maquina a las obligaciónes en cada uno de los buckets de mora,Numero de gestiones realizadas por maquina / Numero de obligaciones totales,Vigente - Castigada
+Indicador de gestion,Intensidad,Intensidad virtual a la cartera,Promedio de gestiones realizadas virtuales a las obligaciónes en cada uno de los buckets mora,Numero de gestiones realizadas virtuales / Numero de obligaciones totales,Vigente - Castigada
+Indicador de gestion,Vueltas,,Numero minimo de veces que se ha gestionado todos las obligaciones unicas de la cartera asignada ,"Ejem: Si hay 2 obligaciones unicas en la cartera asignada, y a una la gestione 5 veces y a la otra 8 veces, la cantidad de vueltas es 5.",Vigente - Castigada
+Indicador de gestion,Acuerdos De Pago,,"Negociacion efectiva con el cliente donde se llega a un compromiso, se ofrece acuerdo sobre el valor pendiente de pago o se ofrecen soluciones de pago en donde se establece un tiempo no mayor a 5 días, para poner al día o cancelar su obligación  ",,Vigente - Castigada
+Indicador de gestion,Promesas De Pago,,Negociacion efectiva con el cliente donde se genera un acuerdo con diferentes plazos para pagar durante un tiempo estimado,,Castigada
+Indicador Gerencial,Rodamiento,Tasa de rodamiento en cuentas,Porcentaje de participación de cuentas de clientes que  iniciaron el mes en un bucket y terminan en un bucket superior,,Vigente
+Indicador Gerencial,Rodamiento,Tasa de rodamiento en saldos,Porcentaje de participación del saldo a capital de clientes que iniciaron el mes en un bucket y terminan en un bucket superior,,Vigente
+Conceptos,Provision ,,"Reserva económica que crean las entidades crediticias con el claro objetivo de cubrir las posibles pérdidas que se puedan ocasionar, brindando seguridad y protección a su patrimonio técnico.",,
+Conceptos,Cosechas,,"Es una metodología que permite analizar la evolución en el tiempo de la cartera de crédito. La presentación se realiza mediante segmentacion de créditos, por ejemplo, por modalidad de crédito, sector económico y otra segmentación que requiera la administración.",,
+Conceptos,Bucket ,,Edad de mora en la que se encuentra el usuario ,"Bucket 0 = Días de mora 0 
+Bucket 1 = Días de mora mayor a 1 y menor a 30 
+Bucket 2 = Días de mora mayor a 31 y menor a 60 
+Bucket 3 = Días de mora mayor a 61 y menor a 90
+Bucket 4 = Días de mora mayor a 91 y menor a 120
+Bucket 5 = Días de mora mayor a 121 y menor a 150 
+Bucket 6 = Días de mora mayor a 151 y menor a 220
+Bucket 7 = Días de mora mayor a 221 y menor a 360
+Bucket 8 = Días de mora mayor a 361 y menor a 540
+Bucket 9 = Días de mora mayor a 541 y menor a 720
+Bucket 10 = Días de mora mayor a 721 ",
+Conceptos,Bucket ,Bucket Abierto,Agrupa los clientes que iniciaron el mes al dia pero entraron en mora durante el mismo,,
+Conceptos,Bucket ,Bucket Cerrado,Agrupa los clientes que inician el mes con mora mayor o igual a 1 dia.,,
+Conceptos,Bucket ,"
+Bucket Afecta Cierre ",Agrupa los clientes que al cierre del mes tendran 30 o mas dias de mora,,
+Conceptos,Bucket ,Bucket no afecta cierre,Agrupa los clientes que al cierre del mes tendra menos de 30 dias de mora,,
+Conceptos,Tombolizacion,,"Reasignación de cartera, según parámetros establecidos donde se distribuye de manera homogenea entre las agencias que realizaran la gestion de cobro",,
+Conceptos,Ciclo,,"Ciclo de facturacion de los clientes donde se identifica su fecha limite de pago y su fecha de corte (2, 10 y 17) para el uso y pago de sus obligaciones",,
+Conceptos,Ciclo,Abierto,Agrupa los clientes que iniciaron el mes al dia pero entraron en mora ya que no cumplieron con el pago del mes,,
+Conceptos,Ciclo,Cerrado,"Agrupa los clientes que inician el mes con mora mayor o igual a 1 dia, vienen con pagos pendientes del mes anterior",,
+Conceptos,Marcadores,,Herramienta a traves de la cual se realiza la marcacion y/o generacion de llamadas para la gestion de cobro con asesor,,
+Conceptos,Embudo,,"Es la representación de las etapas de la gestion de cobro, a traves de este se realiza el seguimiento a las gestiones, el contacto, la efectividad, el cumplimiento y normalizacion o recaudo de la cartera en mora",,
+Conceptos,Alternativas De Pago,,Soluciones de pago que se le ofrece al cliente para rediferir su deuda o ponerse al día con su obligacion ,,
+Conceptos,Abono,,"Pago parcial que realiza el cliente a su obligacion, abonando al pago pendiente o a la deuda total",,
+Conceptos,Abogado,,Agencias o agentes de cobro que realizan la gestion de la cartera,,
+Conceptos,Cartera,,Cantidad de clientes que se encuentran en mora y pendientes de pago con sus creditos. Clientes que deben ser gestionados para recordar su pago pendiente y recuperar el valor adeudado,,
+Conceptos,Cartera,Vigente,"Hace referencia a las obligaciones que están en mora con menos de 180 días, en los casos de clientes activos podrian estar usando nuevamente sus productos rotativos (algunos clientes pueden superar estos días de mora y encontrarse en este estado debido a que se han excluido del castigo según politicas)",,
+Conceptos,Cartera,Castigada,"Hace refencia a las obligaciones con una mora superior o igual a 181 días, estos productos presentan bloqueos definitivos para su uso",,
+Conceptos,Clientes Insolvente,,Clientes que se acogen a la Ley y se declaran sin ingresos para el pago de sus obligaciones,,
+Conceptos,Asignación De Cartera,,Proceso en el que se asigna la base de clientes a cobrar en cada una de las agencias que realizan el proceso de cobro,,
+Conceptos,Conversión,,"Es el proceso por el cual activos o pasivos denominados en una moneda, son cambiados por activos o pasivos denominados en otra moneda.",,
+Conceptos,Disminución De Mora,,"Cuando el cliente tiene 2 o mas facturas en mora y paga la mas vencida, disminuye sus dias de mora",,
+Conceptos,Disminución Forzada,,"Cuando el cliente tiene 2 o mas facturas en mora y paga la mas vencida, disminuye sus dias de mora y pasa de ser afecta cierre a no afecta cierre",,
+Conceptos,Forecast,,"Proceso donde se estiman los ingresos, los gastos y los flujos de efectivo futuros de una empresa o un negocio",,
+Conceptos,Foto De Cartera Castigada,,Base de clientes asignados para la gestion de cartera castigada ,,
+Conceptos,Foto De Cartera Vigente ,,Base de clientes asignados para la gestion de cartera vigente,,
+Conceptos,Mora Abierta ,,Clientes que durante el mes caen en una edad de mora y entran a un nuevo mora,,
+Conceptos,Mora Cerrada,,Clientes que durante el mes cambian de edad  mora (dentro del mora establecida),,
+Conceptos,Mora Forzada ,,Mora de los clientes que inician el mes con mora entre 1 y 30 dias y al final del mes cerraran con mas de 30 dias de mora,,
+Conceptos,Recaudo,,Pagos realizados por los clientes a sus obligaciones en la Compañía ,,
+Conceptos,Saldo Normalizado,,Saldo a capital del cliente que estaba en mora y normaliza su obligacion al ponerse al dia en sus pagos,,
+Conceptos,Saldo Recaudado,,Saldo a capital que se amortiza cuando el cliente realiza un pago ,,
+Conceptos,Wolkvox,,Software a traves de la cual se realiza la marcacion y/o generacion de llamadas para la gestion de cobro con asesor,,
+Conceptos,Rodamiento Neto ,,"Seguimiento a los clientes que iniciaron el mes en mora, se valida como cerraron a final del mes (se tiene en cuenta la activacion intrames)",,
+Conceptos,Rodamiento Bruto,,Seguimiento a los clientes que iniciaron el mes con saldo en mora cero vs como cerraron el mes ,,
+Conceptos,Campañas,,Estrategia de cobranzas para mejorar el indicador de recuperación ,,
+Conceptos,Calidad,,Proceso a traves del cual se garantiza la buena gestión de cobro desde cualquier canal de Cobranzas,,
+Conceptos,Canales,,"Medio por el cual se genera la comunicación con lo clientes, SMS, MAIL, contacto telefónico, WhatsApp, entre otros",,
+Conceptos,Ejecucion De Metas,,Cumplimiento de la meta asignada ,,
+Conceptos,Cumplimiento Diario,,Cumplimiento de la meta diaria que se asigna a cada asesor ,,
+Conceptos,Cobro,,Proceso formal mediante el cual se tramita el cobro de una cuenta por concepto de la compra de un producto o el pago de algún servicio,,
+Conceptos,Gastos Judiciales ,,Se refiere a los gastos legales que hacen las partes en ocasión de un procedimiento judicial.,,
+Conceptos,Escuadrón,,Equipo especializado en cobrar algun segmento de clientes,,
+Conceptos,Capital Recuperado,,Saldo a capital que se amortiza cuando el cliente realiza un pago ,,
+Conceptos,Centrales De Riesgo,,Entidad donde se reporta el buen o mal comportamiento del cliente ,,
+Conceptos,En Mora,,Ocurre cuando el cliente no paga en su fecha de pago ,,
+Conceptos,Tiempo De Conversación,,Tiempo promedio de cada gestión por asesor ,,
+Conceptos,Tiempos De Conexión ,,Tiempo de conexión del asesor sobre el tiempo laborado ,,
+Conceptos,Codeudores,,Avalista (fiador) del cliente,,
+Conceptos,Conexión,,Tiempo real de conexión en su jornada laboral,,
+Conceptos,Participación De Alternativas ,,Se refiere a cuantos clientes poseen alternativa sobre la base total de clientes ,,
+Conceptos,Cuadrantes,,Ranking de la clasificación de metas por asesor,,
+Conceptos,Comisiones,,Valor adicional al salario por cumplimiento de metas,,
+Conceptos,Cortes De Conexión,,Tiempos medidos con el asesor para garantizar una conexión eficiente durante su jornada laboral,,
+Conceptos,Cortes De Productividad,,Tiempos medidos para identificar la productividad de la operación ,,
+Conceptos,Compromisos Pactados,,Se refiere cuando un asesor genera un acuerdo con el cliente ,,
+Conceptos,Beneficios,,Se refiere a una motivación utilizada dentro de las estrategias de cobro para que el cliente realice el pago,,
+Conceptos,Documentos Para Demandas,,Documentos del cliente (Pagare) legales para empezar con una demanda ,,
+Conceptos,Gestores,,Personal que tiene como labor gestionar la cartera ,,
+Conceptos,Productividad,,Indicador de rentabilidad usado para medir el desempeño operacional de la gestion de cobro,,
+Conceptos,Productividad Del Marcador,,Indicador que mide el tiempo de espera entre llamadas entregadas a un  asesor ,,
+Conceptos,Productividad Diaria ,,Alcance diario que logra cada asesor en contactabilidad y efectividad,,
+Conceptos,Tiempos Conexión,,Conexión efectiva del asesor durante su jornada laboral ,,
+Conceptos,Historial Crediticio,,Se refiere al comportamiento crediticio del cliente en el sector reteil o financiero,,
+Conceptos,Honorarios De Cobranza,,Valor adicional de cobro al cliente por no realizar el pago a tiempo este se cobra después de los 11 días de mora y aumenta según rangos de mora,,
+Conceptos,Condonaciónes,,Valor que se aplica al crédito del cliente en caso que cumpliera para algún descuento en la Compañía ,,
+Conceptos,Contención,,Se refiere a no dejar rodar al cliente la mora actual ,,
+Conceptos,Pilotos (Control Y Tratamiento),,Clientes que entran en una estrategia especifica para validar si esta se puede implementar según resultados ,,
+Conceptos,Posibles Castigos,,"Clientes que se encuentran en una edad de mora mayor a 150 dias y que su obligacion puede pasar a estado ""castigo""",,
+Conceptos,Créditos,,Es la cantidad de dinero que te presta una institución financiera y con ello te comprometes a devolverlo a un plazo determinado más los intereses que genere dicho préstamo,,
+Conceptos,Inefectivo,,Falta de efectividad (capacidad de lograr el efecto que se desea),,
+Conceptos,Intensidad,,Mide el numero de veces que se gestiona a un cliente por día ,,
+Conceptos,Interes Por Mora,,Es el rublo que se le genera al cliente después de incurrir en mora despues de su fecha limite de pago ,,
+Conceptos,Descuentos,,"Se conoce como descuento al acto de reducir el precio de un producto o servicio, para la compañía se le otorga a su pago mínimo o total ",,
+Conceptos,Movimiento De Saldo,,Cuando un cliente realiza una compra o realiza un pago de su obligación ,,
+Conceptos,Movimientos Históricos,,Trazabilidad del cliente desde que apertura su crédito ,,
+Conceptos,Recuperación,,Indicador que mide en cuánto tiempo se recuperará el total de la inversión a valor presente (cuando nuestros cliente generan un pago a su tarjeta o crédito),,
+Conceptos,Reporte Negativo,,"Cuando una persona incumple una obligación crediticia con una entidad financiera, comercial o cualquier otra, esto se conoce como un estado de morosidad y genera mala historia crediticia",,
+Conceptos,Soluciones De Pago,,Se refiere a las alternativas de pago que se le brindan al cliente al momento de su gestión de cobranzas,,
+Conceptos,Tareas Especiales ,,Clientes que se encuentran en un codigo para una gestion especifica (solicitud del cliente),,
+Conceptos,Proyección,,"Las proyecciones financieras demuestran la factibilidad, rentabilidad, y las oportunidades para el cumplimiento de las metas",,
+Conceptos,Activación,,Se refiere cuando un cliente entra en estado de morosidad y se activa para la gestion de cobro,,
+Conceptos,Ranking,,"Clasificación de mayor a menor, útil para establecer criterios de valoración.",,
+Conceptos,Afectación,,"Se refiere al riesgo financiero cuando no se gestiona en el momento adecuado y con las estrategias correctas, puede causar daños a las finanzas y la reputación de la empresa. Asimismo, es posible que su impacto afecte a todo el sector, el mercado y la economía.",,
+Conceptos,Agencias,,Casas de cobro que realizan la gestión para la recuperacion de la cartera,,
+Conceptos,Al Dia,,Cuando el cliente no presenta mora en su obligación ,,
+Conceptos,Alerta 5,,"Campo en adminfo donde se encuentra un valor minimo que el cliente debe pagar para la cancelacion total de su deuda, normalmente se usa para clientes castigados a los que se les ofrece un descuento para la cancelacion total del credito",,
+Conceptos,Atribución De Canales ,,Es la relacion que se da a la normalizacion de los clientes cuando se gestiona por canales especificos,,
+Conceptos,Medición,,Expresion numérica o metricas usadas para el seguimiento a las estrategias de cobro,,
+Conceptos,Indicador De Conexión,,Informe donde se refleja asesores activos ,,
+Conceptos,Indicador De Gestiones,,Metrica utilizada para el seguimiento a la gestion de clientes en la gestion de cobro,,
+Conceptos,Indicadores De Calidad,,Metrica utilizada para evaluar la calidad de las gestiones de cobro,,
+Conceptos,Indicadores De Mora,,"Metrica utilizada para evaluar el deterioro, rodamiento, normalizacion o mantenimiento de la cartera",,
+Conceptos,Indicadores De Promesas,,Indicador que nos muestra como vamos con las promesas de pago,,
+Conceptos,Teléfonos Dorados,,Teléfonos del cliente por un ranking de contacto.,,
+Conceptos,Contacto Único ,,Contacto directo con el cliente y el cual se toma solo una vez al mes,,
+Conceptos,Tipos De Mora,,Valoracion realizada a la cartera de acuerdo a los rangos de mora o buckets,,
+Conceptos,Valor Vencido,,Valor del pago minimo pendiente de pago,,
+Conceptos,Voluntad De Pago,,Cuando el cliente realiza abonos inferiores a su pago mínimo ,,
+Conceptos,Mallas horarias,,Es el proceso en el cual se planifica y se definen los horarios laborales de la operación de Cobranzas,,
+Conceptos,Medición De Pilotos ,,Seguimiento realizado a estrategias especificas de cobro donde se busca probar en corto y tener nuevas definiciones,,
+Conceptos,Metas,,"Resultado general que quiees lograr a corto, mediano y largo plazo",,
